@@ -1,0 +1,24 @@
+datasets:
+  # - name: ocr
+  #   json_path: data/pretrain/json/ocr_doclaynet.json
+  #   image_root: data/pretrain/images
+  #   sampling_strategy: all
+  # - name: dla
+  #   # 443757
+  #   json_path: data/VQAv2_train/vqav2.json
+  #   image_root: data/
+  #   sampling_strategy: random:50000
+  # - name: fr
+  #   json_path: data/pretrain/json/fr_hybrid_1206.json
+  #   image_root: data/pretrain/images_fr
+  #   sampling_strategy: random:1000000
+  - name: fr
+    json_path: /inspire/hdd/global_user/chaimingxu-240108540141/Diffusion/LaViDa/data/pretrain/json/fr_hybrid_docfusion.json
+    image_root: /inspire/hdd/global_user/chaimingxu-240108540141/Diffusion/LaViDa/data/pretrain/images_fr_docfusion
+    sampling_strategy: all
+  # - name: tr
+  #   # 78922
+  #   json_path: data/Open-LLaVA-NeXT/open-llava-next/docvqa-all.json 
+  #   image_root: data/Open-LLaVA-NeXT
+  #   sampling_strategy: random:40000
+    

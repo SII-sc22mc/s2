@@ -1,0 +1,20 @@
+datasets:
+  - name: ocr
+    json_path: data/pretrain/json/ocr_doclaynet.json
+    image_root: data/pretrain/images
+    sampling_strategy: all
+  # - name: dla
+  #   # 443757
+  #   json_path: data/VQAv2_train/vqav2.json
+  #   image_root: data/
+  #   sampling_strategy: random:50000
+  # - name: fr
+  #   json_path: data/pretrain/json/fr_hybrid.json
+  #   image_root: data/pretrain/images_fr
+  #   sampling_strategy: all
+  # - name: tr
+  #   # 78922
+  #   json_path: data/Open-LLaVA-NeXT/open-llava-next/docvqa-all.json 
+  #   image_root: data/Open-LLaVA-NeXT
+  #   sampling_strategy: random:40000
+    
